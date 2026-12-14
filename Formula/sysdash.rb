@@ -5,12 +5,12 @@
 class Sysdash < Formula
   desc "Keyboard-driven macOS system dashboard"
   homepage "https://github.com/dantheman0207/sysdash"
-  version "1.1.1"
+  version "1.1.2"
   depends_on :macos
 
   if Hardware::CPU.arm?
-    url "https://github.com/dantheman0207/sysdash/releases/download/v1.1.1/sysdash_1.1.1_darwin_arm64.tar.gz"
-    sha256 "dfa6bf052fec0bb77200f95755fea37cbe1a37cdffaa7d94e2a77a45c48878a8"
+    url "https://github.com/dantheman0207/sysdash/releases/download/v1.1.2/sysdash_1.1.2_darwin_arm64.tar.gz"
+    sha256 "820ce6115e6a11d26eb8f3b6fc59a251d0892f5bf1781ed25ea420c3ed551486"
 
     define_method(:install) do
       bin.install "sysdash"
